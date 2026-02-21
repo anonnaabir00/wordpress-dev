@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# WordPress core (optional - remove if you want to track it)
+wordpress/
+
+# Database volume
+db-data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Uploads (large files)
+wp-content/uploads/
+
+# Node modules (if using npm for plugin development)
+node_modules/
